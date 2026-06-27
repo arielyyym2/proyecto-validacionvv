@@ -1,0 +1,16 @@
+2026-05-17 22:25:19,Ozmoth,CAMBIO_ESTADO,9788420412146,El Quijote,Estado cambiado a: NO_DISPONIBLE por Ozmoth
+2026-05-17 22:25:39,Ozmoth,CAMBIO_ESTADO,9788499926223,Sapiens,Estado cambiado a: REPARACION por Ozmoth
+2026-05-17 22:29:33,SISTEMA,CREAR,978-6077445722,libro de vida,Libro registrado por primera vez
+2026-05-17 22:29:51,Ozmoth,EDITAR,978-6077445722,libro de vidas,ISBN original: 978-6077445722 -> Nuevo ISBN: 978-6077445722 | Modificado por: Ozmoth
+2026-05-17 22:30:22,Ozmoth,ELIMINAR_FISICO,978-6077445722,libro de vidas,Eliminación permanente del catálogo
+2026-05-17 22:31:07,Ozmoth,CAMBIO_ESTADO,9788426141590,El principito,Estado cambiado a: REPARACION por Ozmoth
+2026-05-18 03:50:35,SISTEMA,CREAR,9780156012195,El Principito,Libro registrado por primera vez
+2026-05-18 03:50:39,Ozmoth,EDITAR,9780156012195,El Principito (Edición Ilustrada),ISBN original: 9780156012195 -> Nuevo ISBN: 9780156012195 | Modificado por: Ozmoth
+2026-05-18 04:34:49,SISTEMA,CREAR,9780000000002,Libro Obsoleto,Libro registrado por primera vez
+2026-05-18 04:35:46,Ozmoth,ELIMINAR_LOGICO,9780000000002,Libro Obsoleto,Motivo de baja: a
+2026-05-18 04:35:48,SISTEMA,CREAR,9780156012195,El Principito,Libro registrado por primera vez
+2026-05-18 04:35:50,Ozmoth,EDITAR,9780156012195,El Principito (Edición Ilustrada),ISBN original: 9780156012195 -> Nuevo ISBN: 9780156012195 | Modificado por: Ozmoth
+2026-05-18 04:42:16,SISTEMA,CREAR,9780000000002,Libro Obsoleto,Libro registrado por primera vez
+2026-05-18 04:42:25,Ozmoth,ELIMINAR_LOGICO,9780000000002,Libro Obsoleto,Motivo de baja: caida
+2026-05-18 04:42:27,SISTEMA,CREAR,9780156012195,El Principito,Libro registrado por primera vez
+2026-05-18 04:42:29,Ozmoth,EDITAR,9780156012195,El Principito (Edición Ilustrada),ISBN original: 9780156012195 -> Nuevo ISBN: 9780156012195 | Modificado por: Ozmoth

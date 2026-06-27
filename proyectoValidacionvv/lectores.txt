@@ -1,0 +1,2 @@
+1,Juan,Perez,12345678,Calle A,5551234,juan@mail.com,Masculino,2,false
+2,Ana,Gomez,87654321,Calle B,5555678,ana@mail.com,Femenino,2,true
